@@ -629,6 +629,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [Prospect Energy](https://gitlab.com/prospect-energy/prospect-server) - An open source data platform for the energy access sector that allows you to customize data flows coming from ongrid, minigrid and offgrid sources.
 - [PowerIO](https://github.com/eigenergy/powerio) - Parses power system case files into a typed Network, converts between formats, and builds sparse matrices and graph representations for solver and analysis code.
 - [Digitalization Support Hub](https://github.com/EnAccess/digitalization-support-hub) - An interactive open source map of digital tools for distributed renewable energy companies, with a wizard that matches businesses to suitable tools.
+- [InfDB](https://github.com/tum-ens/InfDB) - A modular, easy-to-configure open-source data and tool infrastructure for energy and infrastructure data that minimizes the effort required for data management in energy system research.
+
 
 ### Energy Policy
 
