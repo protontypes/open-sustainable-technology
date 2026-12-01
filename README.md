@@ -1068,6 +1068,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [EECO](https://github.com/we3lab/eeco) - A package for calculating electricity-related emissions and costs for optimization problem formulation and other computational analyses.
 - [Cloud Assess](https://github.com/kleis-technology/cloud-assess) - An open-source tool to automate the assessment of the environmental impacts of cloud services.
 - [claude-carbon](https://github.com/gwittebolle/claude-carbon) - Tracks the carbon footprint of Claude Code agent sessions with a live CO2 status line, per-model reports and shareable report cards.
+- [Aspen](https://github.com/DigitalPebble/aspen) - Estimates the environmental impact of GitHub workflows per repository or across an entire organisation.
 
 ### Agriculture and Nutrition
 
