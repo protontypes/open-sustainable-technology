@@ -3124,6 +3124,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [Top Of The Poops](https://github.com/top-poop/top-of-the-poops) - Analysing Sewage Information from the UK Environment Agency.
 - [UK Sewage Map](https://github.com/JonnyDawe/UK-Sewage-Map) - A real-time visualization tool showing river sections affected by sewage discharges from combined sewer overflows across the UK.
 - [Wastewater Catchment Areas in Great Britain](https://github.com/tillahoffmann/wastewater-catchment-areas) - This repository provides code to consolidate wastewater catchment areas in Great Britain and evaluate their spatial overlap with statistical reporting units, such as Lower Layer Super Output Areas.
+- [US Private Wells by County](https://github.com/privatewell/us-private-wells-by-county) - Open county-level dataset (CSV, CC BY 4.0) built from 6.8 million household well records in official state databases for 39 US states, with well depth, static water level, yield and measured groundwater quality tables, archived on [Zenodo](https://zenodo.org/records/24379214) (DOI 10.5281/zenodo.24377826).
 
 ### Soil and Land
 
