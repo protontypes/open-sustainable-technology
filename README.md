@@ -630,6 +630,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [PowerIO](https://github.com/eigenergy/powerio) - Parses power system case files into a typed Network, converts between formats, and builds sparse matrices and graph representations for solver and analysis code.
 - [Digitalization Support Hub](https://github.com/EnAccess/digitalization-support-hub) - An interactive open source map of digital tools for distributed renewable energy companies, with a wizard that matches businesses to suitable tools.
 - [InfDB](https://github.com/tum-ens/InfDB) - A modular, easy-to-configure open-source data and tool infrastructure for energy and infrastructure data that minimizes the effort required for data management in energy system research.
+- [voltstack-agsi](https://github.com/achristopoulos-cmyk/voltstack-agsi) - A zero-dependency TypeScript client for GIE's AGSI+ (European gas storage) and ALSI (LNG terminal) transparency APIs, with typed records, automatic pagination and guards for the API's text-typed and placeholder values.
 
 
 ### Energy Policy
