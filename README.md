@@ -325,6 +325,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [BETYdb](https://github.com/PecanProject/bety) - Web-interface to the Biofuel Ecophysiological Traits and Yields Database.
 - [Low Carbon Fuel Standard](https://github.com/bcgov/lcfs) - An online application for fuel suppliers to manage their compliance obligations under the Low Carbon Fuels Act.
 - [BiRD](https://github.com/NREL/BioReactorDesign) - A toolbox to simulate and analyze different designs of bioreactors in OpenFOAM.
+- [feedlock-45z-lite](https://github.com/pjrpjr/feedlock-45z-lite) - Zero-dependency Python CLI for IRC §45Z clean fuel feedstock origin verification, cross-quarter tank mass balance, and SHA-256 hash-locked DOE 45ZCF-GREET workbook auditing.
 
 ## Energy Storage
 
