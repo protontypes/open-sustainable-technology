@@ -376,6 +376,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [APIS](https://github.com/hyphae/APIS) - Autonomous Power Interchange System is an innovative open-source platform that enables Physical Peer-to-Peer (PP2P) energy sharing between distributed batteries in microgrids.
 - [BatteryLife](https://github.com/Ruifeng-Tan/BatteryLife) - A Comprehensive Dataset and Benchmark for Battery Life Prediction.
 - [Battery Pass Data Model](https://github.com/batterypass/BatteryPassDataModel) - Standardizing and streamlining the exchange of battery-related information across the value chain to allow informed stakeholder decisions for sustainable circular economy.
+- [bess-passport-lite](https://github.com/pjrpjr/bess-passport-lite) - Zero-dependency Python CLI that cross-verifies BMS logs against calibrated external power meters using Decimal integration and exports 70-field EU 2023/1542 JSON-LD Digital Battery Passports.
 
 ### Hydrogen
 
