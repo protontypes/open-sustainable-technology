@@ -573,6 +573,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [Shyft](https://gitlab.com/shyft-os/shyft) - A cross-platform framework built around high-performancetime-series storage and analysis, providing the computational foundation for hydrological forecasting and energy-market modelling.
 - [EpexPredictor](https://github.com/b3nn0/EpexPredictor) - Predicts day-ahead electricity prices for various countries in Europe.
 - [odys](https://github.com/ramirocrc/odys) - Schedules a portfolio of generators, batteries, electric vehicles and loads across several electricity markets, maximizing expected profit over price scenarios, with day-ahead positions fixed before prices are known and an optional CVaR risk term.
+- [PowerCure BESS Benchmark](https://github.com/kidcrazequ/powercure-bess-benchmark) - MIT-licensed electricity spot price forecasting benchmark and exact HiGHS MILP battery arbitrage solver (enforcing zero simultaneous charge/discharge under negative prices) for EPEX DE-LU and AEMO NEM SA1 with SHA-256 pre-cutoff verification.
 
 ### Energy Data Accessibility and Integration
 
