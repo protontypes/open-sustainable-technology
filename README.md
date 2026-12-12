@@ -2756,6 +2756,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [urban-heat](https://github.com/damienallen/urban-heat) - Interactive urban heat island effect visualizations for European cities.
 - [CMIP7 Data Request Software](https://github.com/CMIP-Data-Request/CMIP7_DReq_Software) - Quick user guide for python software to interact with the CMIP7 data request.
 - [LogoClim](https://github.com/sustentarea/logoclim) - Allows researchers to integrate high-resolution climate data into agent-based models, supporting reproducible research in ecology, agriculture, environmental sciences, and other fields that rely on climate data.
+- [readnoaa](https://github.com/charlescoverdale/readnoaa) - An R client for NOAA climate data, including GHCN-Daily station records and the 1991-2020 climate normals.
 
 ### Climate Data Processing and Analysis
 
@@ -2839,6 +2840,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [Bluemath](https://github.com/GeoOcean/BlueMath_tk) - Provide a set of statistical tools tailored for climate data analysis, with a focus on statistical classification and prediction.
 - [ESMValCore](https://github.com/ESMValGroup/ESMValCore) - Core functionalities for the ESMValTool, a community diagnostic and performance metrics tool for routine evaluation of Earth System Models in the Climate Model Intercomparison Project.
 - [pyicon](https://gitlab.dkrz.de/m300602/pyicon) - A python post-processing and visualization toolbox for ICON with a focus on ocean data.
+- [climatekit](https://github.com/charlescoverdale/climatekit) - An R package that computes the ETCCDI and ET-SCI climate indices, including SPEI and heatwave measures, from daily station data.
 
 ### Climate Downscaling
 
