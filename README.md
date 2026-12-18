@@ -1437,6 +1437,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 ## Biosphere
 
 > The biosphere includes all ecosystems where life exists, extending from the deep ocean to the lower atmosphere.
+- [eu-ppwr-art24-empty-space-audit](https://github.com/bittee/eu-ppwr-art24-empty-space-audit) - MIT-licensed zero-dependency Python CLI for auditing e-commerce packaging void-space against Regulation (EU) 2025/40 (PPWR) Article 24 <=50% empty-space limits, optimizing EU FEFCO box fleets, and running exact-integer CI packaging waste gates.
+
 
 ### Avian Monitoring and Analysis
 
