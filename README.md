@@ -443,6 +443,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [PySAM](https://github.com/NatLabRockies/pysam) - A Python package for the National Renewable Energy Laboratory’s System Advisor Model.
 - [openTEPES](https://github.com/IIT-EnergySystemModels/openTEPES) - Determines the investment plans of new facilities (generators, ESS and lines) for supplying the forecasted demand at minimum cost.
 - [REopt_API](https://github.com/NREL/REopt_API) - Offers a subset of features from NREL's more comprehensive REopt model. Both models provide concurrent, multiple technology integration and optimization capabilities to help organizations meet their cost savings and energy performance goals.
+- [REopt.jl](https://github.com/NatLabRockies/REopt.jl) - The Julia package that contains the optimization model behind the REopt API. It runs locally, can be customized, and finds the cost-optimal mix of generation, storage, heating and cooling technologies for buildings, campuses and microgrids.
 - [pandapower](https://github.com/e2nIEE/pandapower) - An easy to use open source tool for power system modeling, analysis and optimization with a high degree of automation.
 - [urbs](https://github.com/tum-ens/urbs) - A linear optimization model for distributed energy systems.
 - [Dispa-SET](https://github.com/energy-modelling-toolkit/Dispa-SET) - Allows to model a power system at any level of detail e.g. micro-grid, region, country, continent.
