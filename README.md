@@ -1164,6 +1164,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [Landbruget.dk](https://github.com/Klimabevaegelsen/landbruget.dk) - Organizes data from 18+ Danish government sources into a single, queryable platform to collect, clean, and publish agricultural, environmental, and regulatory data so that journalists, researchers, and citizens can hold the industry accountable.
 - [Open Traceability](https://github.com/ift-gftc/opentraceability) - Open source Seafood traceability libraries.
 - [gleam](https://github.com/un-fao/GLEAM) - R package implementing the FAO GLEAM model to simulate livestock systems and estimate emissions based on herd, feed, and energy flows.
+- [US Raised Bed Garden Dataset](https://github.com/123mason123/us-raised-bed-garden-dataset) - Open, citation-backed US raised-bed agronomy dataset (100 crops, 641 evidence-graded companion pairs, 914 US ZIP3 microclimates, 14-day succession sowing schedules, and NIST PS 20-25 lumber and soil tables) with zero-dependency ESM helpers and a live-formula workbook.
 
 ## Emissions
 
