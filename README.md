@@ -2569,6 +2569,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [wradlib](https://github.com/wradlib/wradlib) - Designed to assist you in the most important steps of processing weather radar data.
 - [xradar](https://github.com/openradar/xradar) - A tool to work in weather radar data in xarray.
 - [PyDDA](https://github.com/openradar/PyDDA) - Designed to retrieve wind kinematics in precipitation storm systems from one or more Doppler weather radars using three dimensional data assimilation.
+- [qc-meteo](https://github.com/xiaoguo123456/qc-meteo) - Zero-dependency Python CLI, AI Agent Skill, and Remote MCP client for Qingchuan Meteo providing free access to China 3,577-city weather, real-time NMC warnings, ECMWF IFS/AIFS, GFS, GRAPES, 51-member ensemble forecasts, and ERA5 historical reanalysis data.
 
 ### Radiative Transfer
 
