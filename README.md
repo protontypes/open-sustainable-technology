@@ -551,6 +551,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 
 - [MUIOGO](https://github.com/EAPD-DRB/MUIOGO) - The integration project to bring the purely Python-based OG-Core model into MUIO, the GUI for OSeMOSYS (CLEWS).
+- [pIES](https://github.com/ThermalEng/pIES) - Visual integrated energy planning workbench with joint capacity sizing and hourly dispatch optimization (HiGHS MILP), monthly demand charges, and full-lifecycle financial evaluation.
 
 ### Energy Markets
 
