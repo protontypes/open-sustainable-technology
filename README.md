@@ -312,6 +312,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [FALCON](https://github.com/idaholab/falcon) - A true fully-coupled THMC simulator, using a finite-element approach to solve highly nonlinear coupled subsurface dynamics for problems such as carbon sequestration, reactive transport, geothermal energy, etc.
 - [GHEDesigner](https://github.com/BETSRG/GHEDesigner) - A Flexible and Automatic Ground Heat Exchanger Design Tool.
 - [GeoCLUSTER](https://github.com/pnnl/GeoCLUSTER) - A Python-based web application that provides a collection of interactive methods for streamlining the visualization of the technical and economic modeling of closed-loop geothermal systems.
+- [forecast-audit](https://github.com/tonizemani2/forecast-audit) - A registered production forecast for the Project Red enhanced geothermal well pair in Nevada, scored each month against the state regulator's records with a reproducible audit script.
 
 ### Bioenergy
 
