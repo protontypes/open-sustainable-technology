@@ -981,6 +981,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [nammayatri](https://github.com/nammayatri/nammayatri) - A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.
 - [biclaR](https://github.com/U-Shift/biclar) - A tool for the design and assessment of different scenarios of the cycling network models in the Lisbon metropolitan area.
 - [ha-evcc](https://github.com/marq24/ha-evcc) - Home Assistant integration for evcc optimized charging of electric vehicles, connecting your EV charger with your PV system.
+- [EV Grid Tariffs](https://github.com/ultratechai/ev-grid-tariffs) - Open data on 28 electricity grid tariffs for EV charging sites, taken from the published price lists of 16 Finnish and 6 Dutch network companies, as CSV and JSON with the source of every price list, plus a browser comparison tool.
 
 ### Production and Industry
 
