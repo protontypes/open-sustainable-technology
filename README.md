@@ -2840,6 +2840,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [Bluemath](https://github.com/GeoOcean/BlueMath_tk) - Provide a set of statistical tools tailored for climate data analysis, with a focus on statistical classification and prediction.
 - [ESMValCore](https://github.com/ESMValGroup/ESMValCore) - Core functionalities for the ESMValTool, a community diagnostic and performance metrics tool for routine evaluation of Earth System Models in the Climate Model Intercomparison Project.
 - [pyicon](https://gitlab.dkrz.de/m300602/pyicon) - A python post-processing and visualization toolbox for ICON with a focus on ocean data.
+- [climatekit](https://github.com/charlescoverdale/climatekit) - An R package that computes the ETCCDI and ET-SCI climate indices, including SPEI and heatwave measures, from daily station data.
 
 ### Climate Downscaling
 
