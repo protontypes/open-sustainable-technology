@@ -2864,6 +2864,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [DeepSensor](https://github.com/tom-andersson/deepsensor) - A Python package for tackling diverse environmental prediction tasks with neural processes.
 - [DeepR](https://github.com/ECMWFCode4Earth/DeepR) - Global reanalysis downscaling to regional scales by means of deep learning techniques.
 - [climr](https://github.com/bcgov/climr) - An R package of downscaled climate data for North America.
+- [OroFlow](https://github.com/Divi19/Oro_Flow) - Lightweight (73.3M) pure-PyTorch terrain-aware Residual Rectified Flow for 25 km ERA5 to 3 km HRRR weather downscaling, with open weights, a 5-year paired dataset, and a live ZeroGPU demo.
 
 ### Natural Hazard and Storms
 
