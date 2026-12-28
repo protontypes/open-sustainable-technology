@@ -208,6 +208,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [PASE](https://gitlab.uliege.be/deal-public/pase) - Simulate an agrivoltaic system, calculating both photovoltaic and agricultural output.
 - [PVNet](https://github.com/openclimatefix/PVNet) - A multi-modal late-fusion model for predicting renewable energy generation from weather data.
 - [EarthPV](https://github.com/open-energy-transition/earthpv) - Free, Open and Global Mapping of Photovoltaic Systems Above 10 kWp, including capacity, growth and orientation.
+- [Energy Simulator Engine](https://github.com/michaelversluis/energysimulator-engine) - A zero-dependency JavaScript simulation engine for residential solar photovoltaic systems, home batteries, dynamic tariffs, heat pumps, and electric vehicles in 15-minute steps.
 
 ### Wind Energy
 
