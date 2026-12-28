@@ -1329,6 +1329,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [HyperGas](https://github.com/SRON-ESG/HyperGas) - Retrieving trace gases enhancements from hyperspectral satellite data and writing it to different formats, including generating plume masks and calculating gas emission rates.
 - [CHEEREIO](https://github.com/drewpendergrass/CHEEREIO) - The CHEmistry and Emissions REanalysis Interface with Observations is a set of Python and shell scripts that support data assimilation and emissions inversions for arbitrary runs of the GEOS-Chem chemical transport model via an ensemble approach.
 - [SINDBAD](https://github.com/LandEcosystems/Sindbad.jl) - A model data integration framework that encompasses the biogeochemical cycles of water and carbon, allowing for extensive and flexible integration of parsimonious models with a diverse set of observational data streams.
+- [OpenAP](https://github.com/junzis/openap) - Open aircraft performance and emission model to estimate the fuel burn and emissions of flights without licensed performance data.
 
 
 ## Industrial Ecology
