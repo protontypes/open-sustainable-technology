@@ -1435,6 +1435,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [open-dpp](https://github.com/open-dpp/open-dpp) - An open-source platform for managing digital product passports.
 - [Open Repair Data](https://github.com/openrepair/data) - Source of the Open Repair Alliance downloadable datasets.
 - [restarters.net](https://github.com/TheRestartProject/restarters.net) - A suite of software for the repair community.
+- [eu-packaging-epr-toolkit](https://github.com/ww1049282751/eu-packaging-epr-toolkit) - Open JSON datasets (EU 97/129/EC material codes, EU-27 packaging EPR registries, PPWR milestones) and zero-dependency Node.js/Python CLIs for local packaging waste weight estimation.
 
 ## Biosphere
 
