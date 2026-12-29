@@ -887,7 +887,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [MyEMS](https://github.com/MyEMS/myems) - Suitable for collecting, analyzing, and reporting energy and carbon emissions such as electricity, water, gas, cooling, and heating in buildings.
 - [BOxCrete](https://github.com/facebookresearch/SustainableConcrete) - An open-source Bayesian optimization framework for probabilistic strength curve prediction and sustainable mix design of concrete.
 - [URBANopt CLI](https://github.com/urbanopt/urbanopt-cli) - An EnergyPlus- and OpenStudio-based simulation platform for district, campus, and neighborhood-scale energy modeling, including thermal and electrical analysis.
-- [Clima Toolbox](https://github.com/gvnbetti/clima-toolbox) - Free, open-source web tools for climate analysis and early architectural design, covering weather files, outdoor comfort, room design and carbon budgets.
+- [Clima Toolbox](https://github.com/gvnbetti/clima-toolbox) - Browser-based tools that take architects from a weather file to early design decisions, linking climate analysis, future climate and urban heat island, outdoor comfort, room design and carbon budgets, with published validation.
 
 ### Mobility and Transportation
 
