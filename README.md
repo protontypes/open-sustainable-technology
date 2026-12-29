@@ -2572,6 +2572,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 - [wradlib](https://github.com/wradlib/wradlib) - Designed to assist you in the most important steps of processing weather radar data.
 - [xradar](https://github.com/openradar/xradar) - A tool to work in weather radar data in xarray.
 - [PyDDA](https://github.com/openradar/PyDDA) - Designed to retrieve wind kinematics in precipitation storm systems from one or more Doppler weather radars using three dimensional data assimilation.
+- [GribStream](https://github.com/GribStream/python-client) - Python client for comparing archived wind and solar irradiance forecasts across model runs at the same location and time.
 
 ### Radiative Transfer
 
