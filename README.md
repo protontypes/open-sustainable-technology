@@ -340,6 +340,8 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 
 - [bslib](https://github.com/FZJ-IEK3-VSA/bslib) - Database with battery parameters based on PerMod as well as functions in order to simulate battery storages. 
 - [impedance.py](https://github.com/ECSHackWeek/impedance.py) - A Python package for working with electro-chemical impedance data.
+- [EIS ECM DRT MCP](https://github.com/ZidingWang/EIS-Analysis-mcp) - Fit equivalent circuits and calculate distributions of relaxation times from battery impedance spectra in batches.
+- [Dual Water Tank MCP](https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp) - Investigate lithium-ion battery aging by fitting a full-cell model to voltage–capacity curves and electrode open-circuit potentials.
 - [PyBaMM](https://github.com/pybamm-team/PyBaMM) - Fast and flexible physics-based battery models in Python.
 - [liionpack](https://github.com/pybamm-team/liionpack) - A battery pack simulation tool that uses the PyBaMM framework.
 - [ENNOID-BMS](https://github.com/EnnoidMe/ENNOID-BMS) - Open Source: Modular BMS based on LTC68XX & STM32 MCU for up to 400V EV battery pack.
