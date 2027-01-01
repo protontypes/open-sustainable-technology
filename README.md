@@ -2215,6 +2215,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [hydromodel](https://github.com/OuyangWenyu/hydromodel) - A Python implementation of conceptual hydrological models, with a focus on the XinAnJiang (XAJ) model, one of the most widely-used rainfall-runoff models, especially in China and Asian regions.
 - [hydrobricks](https://github.com/hydrobricks/hydrobricks) - A flexible hydrological modelling framework.
 - [Pywr-DRB](https://github.com/Pywr-DRB/Pywr-DRB) - An open-source Python model for exploring the role of reservoir operations, transbasin diversions, minimum flow targets, and other regulatory rules on water availability and drought risk in the Delaware River Basin.
+- [RivRetrieve](https://github.com/RivRetrieve/RivRetrieve) - An open-source Python package for finding and downloading river observations like discharge, stage and water temperature directly from national and regional agencies around the world, through one consistent interface.
 
 ### Ocean Models
 
