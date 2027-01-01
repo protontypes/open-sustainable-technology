@@ -1683,6 +1683,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [se.plan](https://github.com/sepal-contrib/se.plan) - This mapping tool combines ecological data on forest restoration with data on restoration’s benefits, costs, and risks.
 - [Planting Optimisation Tool](https://github.com/Chameleon-company/Planting-Optimisation-Tool) - A data-driven recommendation system designed to support sustainable reforestation and agroforestry planning in Timor-Leste.
 - [treetracker-web-map-client](https://github.com/Greenstand/treetracker-web-map-client) - Displays location and details of all trees that have been tracked in Greenstand.
+- [eu-eudr-geojson-validator](https://github.com/applecore2002-sketch/eu-eudr-geojson-validator) - Zero-dependency MIT JavaScript CLI and offline browser tool for validating and auto-repairing WGS84 GeoJSON farm polygons for EU Deforestation Regulation (EUDR) TRACES NT compliance.
 
 ### Ecological and Environmental Modeling
 
