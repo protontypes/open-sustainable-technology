@@ -1,6 +1,6 @@
 <!--lint ignore awesome-badge --> <!--lint ignore double-link -->
 # Open Sustainable Technology 
-[<img src='earth.webp' alt='Illustrated map of the Earth' align='right' width='350'>](https://tabletopwhale.com/)__A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.__<br> <br>Browse the projects by topic, explore the data behind them, or find a project to contribute to.
+[<img src='earth.webp' alt='Illustrated map of the Earth' align='right' width='350'>](https://tabletopwhale.com/)__A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.__<br>
 
 _It is a miracle that our planet has developed a unique and stable environment for life in an otherwise indifferent and hostile cosmos. Life has taken billions of years to build up the natural resources we depend on, such as a protective atmosphere, fertile soil, stable weather, and clean drinking water. As a movement to democratize technological development and knowledge creation, open source has the potential to play a central part in preserving this stability. Open Sustainable Technology's mission is to find, list, and share projects that preserve or analyze natural ecosystems through open technology, methods, data, intelligence, knowledge or tools._
 
