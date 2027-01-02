@@ -2252,6 +2252,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [Clawpack](https://github.com/clawpack/geoclaw) - 2d depth-averaged shallow water equations for flow over varying topography.
 - [CROCO](https://gitlab.inria.fr/croco-ocean/croco) -  Oceanic modeling system resolving very fine scales (especially in the coastal area), and their interactions with larger scales.
 - [FABM](https://github.com/fabm-model/fabm) - A Fortran framework for biogeochemical models of marine and freshwater systems that lets them be coupled to a wide range of hydrodynamic models, including 0D, 1D and 3D models.
+- [OceanBench](https://github.com/mercator-ocean/oceanbench) - Benchmarks ocean forecasting systems against reference datasets and observations.
 
 ### Waves and Currents
 
