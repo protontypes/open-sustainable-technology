@@ -2682,6 +2682,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [ClimKern](https://github.com/tyfolino/climkern) - This kernels refer to datasets containing the radiative sensitivities of TOA (or surface) radiation to changes in fields such as temperature, specific humidity, and surface albedo.
 - [ClimaCore](https://github.com/CliMA/ClimaCore.jl) - Constitutes the dynamical core of the CliMA atmosphere and land models, providing discretization tools to solve the governing equations of the earth system model components.
 - [CLIMBER-X](https://github.com/cxesmc/climber-x) - A comprehensive fast Earth System Model, designed to simulate the evolution of the Earth system on time scales ranging from decades to glacial-interglacial cycles.
+- [Climate REF](https://github.com/Climate-REF/climate-ref) - Evaluates CMIP climate model results against reference data as new datasets are published.
 
 ### Climate Data Standards 
 
