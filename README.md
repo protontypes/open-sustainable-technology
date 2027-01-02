@@ -3306,6 +3306,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [FINPLAN](https://github.com/FINPLAN-Model/FINPLAN-UI) - Tool that evaluates the financial performance of power plant projects over their lifetime by comparing the cost components with available financing sources.
 - [ClimateEconomics](https://github.com/os-climate/witness-core) - A Python package to evaluate the effect of energy way of production on climate change and macro-economy.
 - [ITR-tool](https://github.com/WWF-Sweden/ITR-tool) - Helps companies and financial institutions to assess the temperature alignment of current targets, commitments, and investment and lending portfolios, and to use this information to develop targets for official validation by the SBTi.
+- [EFRAG Digital Template to XBRL Converter](https://github.com/EFRAG-EU/Digital-Template-to-XBRL-Converter) - Converts an Excel template into a digital sustainability report under the EU's voluntary reporting standard.
 
 ### Knowledge Platforms
 
