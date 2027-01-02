@@ -769,6 +769,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [PyPSA-AT](https://github.com/AGGM-AG/pypsa-at) - High resolution, sector-coupled model of the Austrian Energy System.
 - [GENeSYSMOD.jl](https://github.com/GENeSYS-MOD/GENeSYSMOD.jl) - An open source cross-sectoral energy system model aimed at long-term developments of the energy system.
 - [PyPSA-Canada](https://github.com/NRCan/pypsa-canada) - Workflow-based modeling framework for power system analysis in Canada.
+- [EU-Flex](https://github.com/EU-ACER/eu-flex-model) - An open-source electricity-market modelling tool developed by the European Union Agency for the Cooperation of Energy Regulators (ACER) to carry out the EU-wide Flexibility Needs Assessment (FNA), under Article 19e of the Electricity Market Design framework.
 
 
 ### Renewable Energy Integration
