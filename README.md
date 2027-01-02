@@ -1465,6 +1465,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [Nighthawk](https://github.com/bmvandoren/Nighthawk) - A machine learning model for acoustic monitoring of nocturnal bird migration.
 - [GenoFLU](https://github.com/USDA-VS/GenoFLU) - Bird influenza data pipeline to automate genotyping assignment.
 - [nestwatchR](https://github.com/engagement-center/nestwatchR) - Provide a collection of functions to aid in accessing and analyzing the wealth of nesting data contained in the NestWatch database.
+- [BirdNET Live](https://github.com/birdnet-team/birdnet-live-app) - Identifies birds and other animals by sound in real time on Android, iOS and Windows, without an internet connection.
 
 ### Bioacoustics and Acoustic Data Analysis
 
