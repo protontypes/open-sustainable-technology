@@ -396,7 +396,6 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [Vehicle with Fuel Cell Powertrain](https://github.com/mathworks/Fuel-Cell-Vehicle-Model-Simscape) - Fuel cell electric vehicle with battery model and cooling system.
 - [VirtualFCS](https://github.com/Virtual-FCS/VirtualFCS) - A Modelica library for hybrid hydrogen fuel cell and battery power systems.
 - [GEOH2](https://github.com/ClimateCompatibleGrowth/GeoH2) - Calculates the locational cost of green hydrogen production, storage, transport, and conversion to meet demand in a specified location.
-- [GreenHEART](https://github.com/NREL/GreenHEART) - Techno-economic design optimisation of hybrid renewable plants producing green hydrogen, ammonia and steel.
 
 ## Energy Systems
 
@@ -815,7 +814,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [scout](https://github.com/trynthink/scout) - A tool for estimating the future energy use, carbon emissions, and capital and operating cost impacts of energy efficiency and demand flexibility technologies in the U.S. residential and commercial building sectors.
 - [BOPTEST](https://github.com/ibpsa/project1-boptest) - The Building Optimization Testing (BOPTEST) Framework enables the assessment and benchmarking of control algorithms for building energy management.
 - [BOPTEST-Gym](https://github.com/ibpsa/project1-boptest-gym) - The OpenAI-Gym interface of the BOPTEST framework facilitates the assessment and benchmarking of RL algorithms for building energy management.
-- [HPXML to Home Energy Score Translator](https://github.com/NREL/hescore-hpxml) - This translator script takes an HPXML file or directory of files as an input and generates HEScore inputs from it.
+- [HPXML to Home Energy Score Translator](https://github.com/rubythonode/hescore-hpxml) - This translator script takes an HPXML file or directory of files as an input and generates HEScore inputs from it.
 - [LoadProfileGenerator](https://github.com/FZJ-IEK3-VSA/LoadProfileGenerator) - A program for generating load curves for residential consumers. Agent-based and extremely detailed.
 - [The-building-data-genome-project](https://github.com/buds-lab/the-building-data-genome-project) - A collection of non-residential buildings for performance analysis and algorithm benchmarking.
 - [EnergyPlus](https://github.com/NatLabRockies/EnergyPlus) - A whole building energy simulation program that engineers, architects, and researchers use to model both energy consumption and water usage in buildings.
@@ -1379,7 +1378,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [LCIA](https://github.com/ecoinvent/lcia) - Contains important files from the ecoinvent Life Cycle Impact Assessment method implementation procedure for ecoinvent.
 - [CELAVI](https://github.com/NatLabRockies/celavi) - The Circular Economy Lifecycle Assessment and VIsualization framework allows stakeholders to quantify and visualize potential regional and sectoral transfers of impacts that could result from transitioning to a circular economy, with particular focus on energy material.
 - [flodym](https://github.com/pik-piam/flodym) - The Flexibe Open Dynamic Material Systems Model library provides key functionality for building material flow analysis models.
-- [LiAISON](https://github.com/NREL/LiAISON) - A Python framework for performing automated, scalable life cycle assessment with support for prospective analysis using integrated assessment model scenarios.
+- [LiAISON](https://github.com/rwoodsrobinson/LiAISON) - A Python framework for performing automated, scalable life cycle assessment with support for prospective analysis using integrated assessment model scenarios.
 - [Wurst](https://github.com/polca/wurst) - A python package for linking and modifying industrial ecology models, with a focus on sparse matrices in life cycle assessment.
 - [IfcLCA](https://github.com/IfcLCA/IfcLCA) - Provides access to environmental impact material data sourced from open data published by Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren.
 
