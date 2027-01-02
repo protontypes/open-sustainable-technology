@@ -43,8 +43,20 @@ theme:
   logo: 'logo.png'
   favicon: 'favicon.png'
   palette:
-        primary: 'teal'
-        accent: 'light'
+    - media: '(prefers-color-scheme: light)'
+      scheme: default
+      primary: 'teal'
+      accent: 'light'
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: '(prefers-color-scheme: dark)'
+      scheme: slate
+      primary: 'teal'
+      accent: 'light'
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
   features:
     - navigation.tabs
     - navigation.tabs.sticky
