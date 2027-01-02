@@ -21,6 +21,8 @@ dds | Development distribution score.
 score | A metric evaluating the project's quality or performance.
 citations | Number of times the project has been referenced.
 total_number_of_dependencies | Total dependencies required for the project.
+total_dependent_repos | Number of repositories that depend on the project.
+total_dependent_packages | Number of packages that depend on the project.
 total_commits | Total commits made in the project.
 latest_commit_activity | The timestamp of the most recent commit made to the project repository on the main branch. 
 code_of_conduct | Indicates existence of a document or section outlining the expected behavior and ethical guidelines for individuals interacting within the project or community.
@@ -40,6 +42,7 @@ Metadata (column name) | Definition
 ------------ | ------------- 
 organization_name | The name of the organization.
 organization_description | Description or summary of the organization.
+organization_location | Location provided in the organization's profile.
 organization_website | The URL of the organization's official website.
 organization_namespace_url | The URL link to the organization on GitHub or similar platforms.
 total_listed_projects_in_organization | The total number of projects that are listed on OpenSustain.tech.
