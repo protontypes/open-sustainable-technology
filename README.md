@@ -268,6 +268,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [WAVES](https://github.com/NatLabRockies/WAVES) - Wind Asset Value Estimation System is a tool for estimating the lifecycle costs of offshore wind projects using NREL's flagship techno economic models.
 - [wind-up](https://github.com/resgroup/wind-up) - A tool to assess yield uplift of wind turbines.
 - [WindGym](https://gitlab.windenergy.dtu.dk/sys/windgym) - Provides a dynamic wind farm environment for developing and evaluating reinforcement learning agents for wind farm control.
+- [Sunflow](https://github.com/dmidk/sunflow) - Framework for real-time satellite-based solar irradiance nowcasting at the Danish Meteorological Institute.
 
 ### Hydro Energy
 
