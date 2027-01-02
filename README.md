@@ -2765,6 +2765,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [CMIP7 Data Request Software](https://github.com/CMIP-Data-Request/CMIP7_DReq_Software) - Quick user guide for python software to interact with the CMIP7 data request.
 - [LogoClim](https://github.com/sustentarea/logoclim) - Allows researchers to integrate high-resolution climate data into agent-based models, supporting reproducible research in ecology, agriculture, environmental sciences, and other fields that rely on climate data.
 - [OpenUHI](https://github.com/Joaquincuevas/openuhi) - A Python library and CLI that maps the surface urban heat island of a city described in one YAML file, using Landsat, Sentinel-2 and OpenStreetMap.
+- [readnoaa](https://github.com/charlescoverdale/readnoaa) - An R client for NOAA climate data, including GHCN-Daily station records and the 1991-2020 climate normals.
 
 ### Climate Data Processing and Analysis
 
