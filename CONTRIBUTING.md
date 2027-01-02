@@ -32,7 +32,7 @@ You can also ask about any potential projects or additions on [our Discord](http
 * Add your project in the following format:              
  ``- [Project Name](Project URL) - A sentence that describes your project and what makes it different from others.``        
 * If available, use the Git link to the central repository of your project. This makes it easier for developers and maintainers to review the project faster.    
-* Create a Pull Request.
+* Create a Pull Request and fill in our [pull request template](https://github.com/protontypes/open-sustainable-technology/blob/main/.github/pull_request_template.md). GitHub only adds it automatically in the web form, so copy it into the description if you use the command line, the API or an AI agent. Pull requests for new projects that do not use the template will be closed.
 
 More details on how to do pull requests can be found in the official GitHub [documentation](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
 
