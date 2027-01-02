@@ -2576,6 +2576,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [wradlib](https://github.com/wradlib/wradlib) - Designed to assist you in the most important steps of processing weather radar data.
 - [xradar](https://github.com/openradar/xradar) - A tool to work in weather radar data in xarray.
 - [PyDDA](https://github.com/openradar/PyDDA) - Designed to retrieve wind kinematics in precipitation storm systems from one or more Doppler weather radars using three dimensional data assimilation.
+- [HookEcho](https://github.com/d4vid87/hookecho)  A free, open-source weather radar for browsers, desktop and Android to watch recent scans near a saved place, read the warning that covers it, or rewind years of NEXRAD data to study a storm. 
 
 ### Radiative Transfer
 
