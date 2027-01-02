@@ -3222,6 +3222,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [wlts.py](https://github.com/brazil-data-cube/wlts.py) - Produce information on land use and coverage used by the Brazilian Government to make public policy decisions.
 - [Soil-DRaH](https://github.com/ktoddbrown/SoilDRaH) - The Soil Data Rescue and Harmonization project is a collaborative effort to rescue, harmonize, and curate soil data from multiple sources.
 - [Collect Earth Online](https://github.com/openforis/collect-earth-online) - Crowdsourced visual interpretation of on-demand satellite imagery for land use assessment.
+- [Terrarium.jl](https://github.com/NumericalEarth/Terrarium.jl) - A differentiable, GPU-aware framework for land modeling that combines physics with data-driven methods.
 
 ### Ecotoxicology
 
