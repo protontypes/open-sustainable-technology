@@ -1985,6 +1985,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [Zamba](https://github.com/drivendataorg/zamba) - A Python package for identifying hundreds of kinds of animals, training custom models, and estimating distance from camera trap videos and images.
 - [EarthRanger](https://github.com/PADAS/er-server) - Aids protected area managers, ecologists, and wildlife biologists in making more informed operational decisions for wildlife conservation.
 - [amt](https://github.com/jmsigner/amt) - Make handling and analyzing animal telemetry data easier by providing functions that simplify common tasks, such as data filtering, calculation of path characteristics and home ranges, and the preparing data for more complex analyse.
+- [SPARROW](https://github.com/microsoft/SPARROW) - A solar-powered edge AI device that monitors wildlife in remote areas with camera traps and acoustic sensors and transmits the results by satellite.
  
 ### Wildfire
 
