@@ -689,6 +689,7 @@ Your contribution is essential to [keep this initiative alive](https://opencolle
 - [GridFM](https://github.com/gridfm/gridfm-graphkit) - Train, finetune and interact with a foundation model for the electric power grid.
 - [ERAD](https://github.com/NLR-Distribution-Suite/erad) - Graph based Python library for computing resilience metrics for power distribution systems.
 - [ToOp](https://github.com/eliagroup/ToOp) - Propose new topology strategies to the operators with the goal to lower redispatch costs and carbon emissions.
+- [PowerMCP](https://github.com/Power-Agent/PowerMCP) - A collection of MCP servers that let AI assistants run power system studies with tools such as PyPSA, pandapower and OpenDSS.
 
 ### Grid Management and Microgrid
 
